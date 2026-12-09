@@ -1,7 +1,13 @@
 body { margin: 0; padding: 2rem; color: #182230; background: #f4f6f8; font: 1rem/1.6 Arial, sans-serif; }
 main { max-width: 880px; margin: auto; }
 .image-preview { display: grid; min-height: 180px; place-items: center; background: white; border: 1px solid #dce2e8; }
-.image-preview img { width: 220px; height: auto; }
+.image-preview img {
+  box-sizing: border-box;
+  width: min(260px, 100%);
+  height: auto;
+  border: 20px ridge;
+  border-color: #85ceed #ffb5c0 #8ef08b #ffeed4;
+}
 #header span { color: pink; }
 span { color: green; }
 #header *:last-child { color: orange; }
@@ -10,3 +16,4 @@ p > span { color: red; }
 table { width: 100%; border-collapse: collapse; background: white; }
 th, td { padding: .7rem; border: 1px solid #cbd5df; text-align: left; }
 th { background: #e9eef3; }
+
