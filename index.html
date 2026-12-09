@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 1 Copy Copy · CSS structure and properties</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { font-family: Arial, sans-serif; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lab 1 Copy Copy</h1>
+    <p style="font-size: 0.9rem;">This sentence demonstrates an inline CSS declaration.</p>
+    <section class="image-preview" aria-label="KAU logo preview">
+      <img src="https://cpit405.gitlab.io/images/KAU_logo.png" alt="King Abdulaziz University logo">
+    </section>
+
+    <h2>CSS selector results</h2>
+    <div id="header">
+      <span class="myclass1">Every</span>
+      <span class="myclass2">one can</span>
+      <span class="myclass3">success.</span>
+    </div>
+    <p>One machine can do the work of fifty ordinary men.
+      <span class="myclass4">No machine can do the work of one extraordinary man.</span>
+    </p>
+
+    <table>
+      <thead><tr><th>Element</th><th>Computed color</th><th>Color on hover</th><th>Reason</th></tr></thead>
+      <tbody>
+        <tr><td><code>.myclass1</code></td><td>Pink</td><td>Blue</td><td>The external first-child hover rule overrides pink while hovering.</td></tr>
+        <tr><td><code>.myclass2</code></td><td>Pink</td><td>Pink</td><td>The external ID descendant rule has higher specificity than the span rule.</td></tr>
+        <tr><td><code>.myclass3</code></td><td>Orange</td><td>Orange</td><td>The external last-child rule is more specific than the ID descendant rule.</td></tr>
+        <tr><td><code>.myclass4</code></td><td>Red</td><td>Red</td><td>The direct child selector is more specific than the plain span selector.</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
